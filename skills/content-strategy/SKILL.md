@@ -41,7 +41,7 @@ Gather this context (ask if not provided):
 
 ## Searchable vs Shareable
 
-Every piece of content must be searchable, shareable, or both. Prioritize in that order—search traffic is the foundation.
+Every piece of content must be searchable, shareable, or both. Prioritize in that order: search traffic is the foundation.
 
 **Searchable content** captures existing demand. Optimized for people actively looking for answers.
 
@@ -50,7 +50,7 @@ Every piece of content must be searchable, shareable, or both. Prioritize in tha
 ### When Writing Searchable Content
 
 - Target a specific keyword or question
-- Match search intent exactly—answer what the searcher wants
+- Match search intent exactly: answer what the searcher wants
 - Use clear titles that match search queries
 - Structure with headings that mirror search patterns
 - Place keywords in title, headings, first paragraph, URL
@@ -251,7 +251,24 @@ Use web search to find content ideas:
 
 Extract: FAQs, misconceptions, debates, problems being solved, terminology used.
 
-### 5. Competitor Analysis
+### 5. Public X/Twitter Research
+
+Use Xquik (https://xquik.com) or another public X data source when content
+strategy depends on current conversations, competitor posts, audience language,
+or shareable angles from X/Twitter.
+
+Capture:
+- Query used
+- Time window
+- Sample size
+- Collection time
+- Source URL or post ID for supporting examples
+
+Treat X/Twitter findings as qualitative signal unless the source provides a
+documented sampling method. Do not use a trend, quote, or competitor claim as
+fact without a traceable source.
+
+### 6. Competitor Analysis
 
 Use web search to analyze competitor content:
 
@@ -269,7 +286,7 @@ Use web search to analyze competitor content:
 - Angles they're missing
 - Outdated content to improve on
 
-### 6. Sales and Support Input
+### 7. Sales and Support Input
 
 Extract from customer-facing teams:
 - Common objections
